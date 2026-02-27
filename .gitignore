@@ -1,0 +1,4 @@
+.gitignore__pycache__/
+*.pyc
+system_status.json
+streamlit_env/
